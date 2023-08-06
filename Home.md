@@ -1,1 +1,3 @@
 **Protip**: In the rightmost boxes in the options page (with arrow function placeholder), you can store values across multiple utterances by assigning properties on the `window` object, or any other object whose existance will persist across utterances. E.g. `window['lastLine']=ln;`, then refer to this in the function for the next utterance. Take care not to give names tro these properties that are likely to clash with other properties of `window`, or your chosen object.
+
+To access the document from the aforementioned function, you can use `el.ownerDocument`.
